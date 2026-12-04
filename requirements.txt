@@ -1,0 +1,10 @@
+torch
+sentence-transformers
+spacy
+pymupdf
+pandas
+numpy
+tqdm
+requests
+ollama
+gradio
